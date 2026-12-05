@@ -63,7 +63,7 @@ h2{font-size:clamp(24px,3.4vw,34px);font-weight:800;margin-bottom:8px}
 .social{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}.social a{border:2px solid var(--line);border-radius:999px;padding:8px 20px;font-weight:700}.social a:hover{border-color:var(--blue)}
 .qf{display:grid;gap:12px;max-width:560px}.qf input,.qf select,.qf textarea{font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}
 .work img{width:100%;height:200px;object-fit:cover;border-radius:12px;margin-bottom:14px}.work .more{color:var(--blue);font-weight:800;font-size:15px}
-.proj{margin-bottom:40px}.proj h3{font-size:22px}.proj p{color:#5f6368;margin-bottom:14px}.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.shots img{width:100%;height:240px;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:#f1f3f4}
+.proj{border:1px solid var(--line);border-radius:18px;background:#fff;margin-bottom:14px;overflow:hidden}.proj-head{display:flex;align-items:center;gap:14px;width:100%;background:none;border:0;padding:18px 20px;cursor:pointer;font-family:inherit;color:var(--ink);text-align:start}.proj-head:hover{background:var(--soft)}.proj-txt{flex:1;min-width:0}.proj-title{display:block;font-size:20px;font-weight:800;line-height:1.6}.proj-desc{display:block;color:#5f6368;font-size:15px;line-height:1.7}.proj-chev{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .25s ease,background .25s ease,border-color .25s ease}.proj-chev::before{content:"";width:9px;height:9px;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg);margin-top:-4px;transition:border-color .25s ease}.proj.open .proj-chev{transform:rotate(180deg);background:var(--blue);border-color:var(--blue)}.proj.open .proj-chev::before{border-color:#fff}.proj-body{max-height:0;overflow:hidden;transition:max-height .35s ease}.proj-body .shots{padding:0 20px 20px}.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.shots img{width:100%;height:240px;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:#f1f3f4}
 .shots img:only-child{max-width:600px;height:auto;aspect-ratio:1200/620;object-fit:contain}
 .shots.stack{grid-template-columns:1fr}.shots.stack img{height:auto;max-width:none;aspect-ratio:auto;object-fit:contain}
 footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:#5f6368}
@@ -131,14 +131,14 @@ footer img{height:30px}
 <h2 data-ar="أعمال سابقة" data-en="Previous work">أعمال سابقة</h2>
 <p class="sub" data-ar="مشاريع اشتغلنا عليها." data-en="Projects we worked on.">مشاريع اشتغلنا عليها.</p>
 <div class="proj">
-<h3>Korean Red Root</h3>
-<p data-ar="صفحة هبوط لمنتج الجنسنج الأحمر الكوري." data-en="Landing page for a Korean red ginseng gift set.">صفحة هبوط لمنتج الجنسنج الأحمر الكوري.</p>
-<div class="shots stack"><img src="assets/1-krr-shot-hero.jpg" alt="Korean Red Root - الصفحة الرئيسية" loading="lazy"><img src="assets/2-krr-shot-gallery.jpg" alt="Korean Red Root - معرض الصور" loading="lazy"><img src="assets/3-krr-shot-order.jpg" alt="Korean Red Root - نموذج الطلب" loading="lazy"></div>
+<button class="proj-head" type="button" aria-expanded="false"><span class="proj-txt"><span class="proj-title">Korean Red Root</span><span class="proj-desc" data-ar="صفحة هبوط لمنتج الجنسنج الأحمر الكوري." data-en="Landing page for a Korean red ginseng gift set.">صفحة هبوط لمنتج الجنسنج الأحمر الكوري.</span><span class="proj-chev" aria-hidden="true"></span></button>
+<div class="proj-body"><div class="shots stack"><img src="assets/1-krr-shot-hero.jpg" alt="Korean Red Root - الصفحة الرئيسية" loading="lazy"><img src="assets/2-krr-shot-gallery.jpg" alt="Korean Red Root - معرض الصور" loading="lazy"><img src="assets/3-krr-shot-order.jpg" alt="Korean Red Root - نموذج الطلب" loading="lazy"></div>
+</div>
 </div>
 <div class="proj">
-<h3>GFOS ERP</h3>
-<p data-ar="برنامج لإدارة وتشغيل مصانع الملابس الجاهزة." data-en="Software for managing and running garment factories.">برنامج لإدارة وتشغيل مصانع الملابس الجاهزة.</p>
-<div class="shots stack"><img src="assets/1-gfos-control.jpg" alt="GFOS ERP - غرفة قيادة ومتابعة المصنع" loading="lazy"><img src="assets/2-gfos-stages.jpg" alt="GFOS ERP - مراحل تشغيل أوامر الإنتاج" loading="lazy"><img src="assets/3-gfos-balance.jpg" alt="GFOS ERP - قائمة المركز المالي" loading="lazy"></div>
+<button class="proj-head" type="button" aria-expanded="false"><span class="proj-txt"><span class="proj-title">GFOS ERP</span><span class="proj-desc" data-ar="برنامج لإدارة وتشغيل مصانع الملابس الجاهزة." data-en="Software for managing and running garment factories.">برنامج لإدارة وتشغيل مصانع الملابس الجاهزة.</span><span class="proj-chev" aria-hidden="true"></span></button>
+<div class="proj-body"><div class="shots stack"><img src="assets/1-gfos-control.jpg" alt="GFOS ERP - غرفة قيادة ومتابعة المصنع" loading="lazy"><img src="assets/2-gfos-stages.jpg" alt="GFOS ERP - مراحل تشغيل أوامر الإنتاج" loading="lazy"><img src="assets/3-gfos-balance.jpg" alt="GFOS ERP - قائمة المركز المالي" loading="lazy"></div>
+</div>
 </div>
 </div></section>
 <!-- مشاريع تانية: كرر كارت .work هنا / more projects: duplicate the .work card -->
@@ -189,6 +189,20 @@ document.getElementById("qsend").onclick=function(){
 document.getElementById("lang").onclick=function(){lang=lang==="ar"?"en":"ar";apply()};
 document.getElementById("y").textContent=new Date().getFullYear();
 apply();
+// أكورديون أعمال سابقة / previous-work accordion
+document.querySelectorAll(".proj-head").forEach(function(b){
+  b.addEventListener("click",function(){
+    var p=b.closest(".proj"), body=p.querySelector(".proj-body"), open=!p.classList.contains("open");
+    p.classList.toggle("open",open);
+    b.setAttribute("aria-expanded",open?"true":"false");
+    if(open){
+      body.style.maxHeight=body.scrollHeight+"px";
+      body.querySelectorAll("img").forEach(function(im){
+        if(!im.complete){im.addEventListener("load",function(){if(p.classList.contains("open")){body.style.maxHeight=body.scrollHeight+"px"}})}
+      });
+    } else { body.style.maxHeight="0px"; }
+  });
+});
 </script>
 </body>
 </html>
