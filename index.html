@@ -197,10 +197,13 @@ document.querySelectorAll(".proj-head").forEach(function(b){
     b.setAttribute("aria-expanded",open?"true":"false");
     if(open){
       body.style.maxHeight=body.scrollHeight+"px";
-      body.querySelectorAll("img").forEach(function(im){
-        if(!im.complete){im.addEventListener("load",function(){if(p.classList.contains("open")){body.style.maxHeight=body.scrollHeight+"px"}})}
-      });
-    } else { body.style.maxHeight="0px"; }
+      clearTimeout(body._t);
+      body._t=setTimeout(function(){if(p.classList.contains("open")){body.style.maxHeight="none"}},400);
+    } else {
+      clearTimeout(body._t);
+      body.style.maxHeight=body.scrollHeight+"px";
+      requestAnimationFrame(function(){requestAnimationFrame(function(){body.style.maxHeight="0px"})});
+    }
   });
 });
 </script>
