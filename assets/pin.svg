@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="352 190 320 417" width="320" height="417">
+  <defs>
+    <clipPath id="pin"><path clip-rule="evenodd" d="M512,606.5 C473.11,567.61 352,447 352,354 A160,163.5 0 0 1 672,354 C672,447 550.89,567.61 512,606.5 Z M512,283 L536.5,351 L512,339.5 L487.5,351 Z M487.5,366.5 L512,433.5 L536.5,366.5 L512,377 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#pin)">
+    <rect x="352" y="190" width="160" height="168" fill="#EA4335"/>
+    <rect x="512" y="190" width="160" height="168" fill="#4285F4"/>
+    <rect x="352" y="358" width="160" height="250" fill="#FBBC05"/>
+    <rect x="512" y="358" width="160" height="250" fill="#34A853"/>
+  </g>
+</svg>
